@@ -1,0 +1,1 @@
+HttpBuilder is designed to make it very easy to build and handle complex network requests in a way that is simple to refactor and reuse.
